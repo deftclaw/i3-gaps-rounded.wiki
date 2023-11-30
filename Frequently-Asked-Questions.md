@@ -21,13 +21,13 @@ for_window [class=.*] border pixel 0
 
 # How do I install i3?
 
-As with any other software, please check your distribution's package manager (apt, pacman, …) for a packaged version of i3-gaps first. You can also find a list in the [wiki](https://github.com/Airblader/i3/wiki/Compiling-&-Installing). Packages usually are marked as conflicting with i3 such that installing i3-gaps will replace i3 cleanly. You don't have to (but certainly can) backup your i3 config file as i3-gaps will read the same file and is backwards compatible. Please note that you should not be editing the config under `/etc` directly, but have a local config file in your home directory. 
+As with any other software, please check your distribution's package manager (apt, pacman, …) for a packaged version of i3-gaps first. You can also find a list in the [wiki](https://github.com/deftclaw/i3-gaps-rounded/wiki/Compiling-&-Installing). Packages usually are marked as conflicting with i3 such that installing i3-gaps will replace i3 cleanly. You don't have to (but certainly can) backup your i3 config file as i3-gaps will read the same file and is backwards compatible. Please note that you should not be editing the config under `/etc` directly, but have a local config file in your home directory. 
   
 If you are an advanced user and know what you're doing, you can also build i3-gaps from source. We generally do not recommend (or support) this as the exact instructions depend on the distribution and bypassing your package manager is never a good idea. If your distribution does not ship i3-gaps as a package, please contact the corresponding people in your distribution or, if you know how, provide a package yourself. This also helps the entire community of your distribution. :-)
 
 # How do I build i3 from source?
 
-Please see [Compiling & Installing](https://github.com/Airblader/i3/wiki/Compiling-&-Installing).
+Please see [Compiling & Installing](https://github.com/deftclaw/i3-gaps-rounded/Compiling-&-Installing).
 
 # Why can't you merge i3-gaps into i3?
 

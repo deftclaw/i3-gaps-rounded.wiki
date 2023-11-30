@@ -14,7 +14,7 @@ If you are new to i3, you should read the [i3 userguide](https://i3wm.org/docs/u
 
 # I am new to i3-gaps
 
-Please refer to the [README](https://github.com/deftclaw/i3-gaps-rounded/README.md) for an introduction of what i3-gaps is.
+Please refer to the [README](https://github.com/deftclaw/i3-gaps-rounded/blob/main/README.md) for an introduction of what i3-gaps is.
 
 # I have a question
 

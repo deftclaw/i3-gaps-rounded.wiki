@@ -2,6 +2,8 @@ Welcome to i3-gaps! This wiki contains information & help for users. If you thin
 
 ---
 
+_DISCLAIMER: Deftclaw is not the original author of i3-gaps, i3-gaps-rounded, nor this wiki explaining it's setup. When I realized that [Airblader](https://github.com/Airblader) had archived i3-gaps I decided to combine the wiki info from that repository with a fork of [jbenden](https://github.com/jbenden)'s i3-gaps-rounded so that the instructions and code would live together. I take no credit / responsibility for their work, I'm simply collecting necessary pieces together for posterity. Thank you_  
+
 # I want to install i3-gaps
 
 See [Installation](https://github.com/Airblader/i3/wiki/Installation).

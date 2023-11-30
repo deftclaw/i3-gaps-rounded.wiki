@@ -27,7 +27,7 @@ If you are an advanced user and know what you're doing, you can also build i3-ga
 
 # How do I build i3 from source?
 
-Please see [Compiling & Installing](https://github.com/deftclaw/i3-gaps-rounded/Compiling-&-Installing).
+Please see [Building from Source](https://github.com/deftclaw/i3-gaps-rounded/wiki/Building-from-source).
 
 # Why can't you merge i3-gaps into i3?
 

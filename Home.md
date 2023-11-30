@@ -6,7 +6,7 @@ _DISCLAIMER: Deftclaw is not the original author of i3-gaps, i3-gaps-rounded, no
 
 # I want to install i3-gaps
 
-See [Installation](https://github.com/Airblader/i3/wiki/Installation).
+See [Installation](https://github.com/deftclaw/i3-gaps-rounded/wiki/Installation).
 
 # I am new to i3
 
@@ -14,10 +14,10 @@ If you are new to i3, you should read the [i3 userguide](https://i3wm.org/docs/u
 
 # I am new to i3-gaps
 
-Please refer to the [README](https://github.com/Airblader/i3/blob/gaps-next/README.md) for an introduction of what i3-gaps is.
+Please refer to the [README](https://github.com/deftclaw/i3-gaps-rounded/blob/gaps-next/README.md) for an introduction of what i3-gaps is.
 
 # I have a question
 
-1. Look through our [FAQ](https://github.com/Airblader/i3/wiki/Frequently-Asked-Questions) to see if your question has already been answered there.
+1. Look through our [FAQ](https://github.com/deftclaw/i3-gaps-rounded/wiki/Frequently-Asked-Questions) to see if your question has already been answered there.
 2. Head over to [/r/i3wm](https://www.reddit.com/r/i3wm) and ask your question there.
 3. If all fails, open an issue here on GitHub.
